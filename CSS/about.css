@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: o;
+  box-sizing: border-box;
+}
+
+#demo::first-line {
+  color: brown;
+}
+
+#memo::first-letter {
+  font-size: 50px;
+}
+
+#image-link img {
+  display: none;
+}
+
+#image-link:hover:before {
+  content: url(./images/redcharlie-vQVWIsIBafA-unsplash.jpg);
+  width: 2px;
+  height: fit-content;
+}
+
+#about:first-letter {
+  color: gray;
+  font-size: 50px;
+}
+
+#about {
+  display: inline-block;
+}
+
+img {
+  opacity: 0.5;
+}
+
+img:hover {
+  opacity: 1;
+}
+.animate_animated {
+  animation: reverse;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+}

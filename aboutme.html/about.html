@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      table, td, th {
+        border: 1px solid black;
+      }
+      a{
+        color: green;
+      }
+      #first-link{
+        color: brown;
+      }
+      #second-link{
+        text-decoration: none;
+      }
+      .input-field{
+        margin: 10px;
+      }
+      input{
+        width: 100%;
+      }
+      #btn{
+        background-color: green;
+        color: white;
+        width: 98%;
+        border: none;
+        margin-left: 8px;
+        padding: 10px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav></nav>
+    <table>
+      <thead>
+        <tr>
+          <th>  </th>
+          <th>S/N</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>course</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1o</td>
+          <td>1</td>
+          <td>Adedayo</td>
+          <td>adedayo@gmail.com</td>
+          <td>HTML</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <form action="" style=" max-width: 450px; margin: auto; border: 1px solid grey; padding: 20px;">
+      <h3>Registration</h3>
+      <!-- <label for="">Name</label>
+      <input type="text" />
+      <label for="Email"></label>
+      <input type="Email" />
+      <label for="Password"></label>
+      <input type="Password" name" "ide">
+      <label for="confirm password"></label>
+      <input type="password" name""ide"> -->
+      <div class="input-field">
+        <label for=>Name</label>
+        <input type="text" placeholder="Enter your name:">
+      </div>
+      <div class="input-field">
+        <label for=>Email</label>
+        <input type="email" required>    
+      </div>
+      <div class="input-field">
+        <label for=>Phone Number</label>
+        <input type="number" name="" id="">
+      </div>
+      <div class="input-field">
+        <label for="">Confirm Password</label>
+        <input type="password" name="" id="">
+      </div>
+      <div>
+        <button id="btn">submit</button>
+      </div>
+    </form>
+  </body>
+</html>

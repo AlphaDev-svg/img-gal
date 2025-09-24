@@ -1,0 +1,35 @@
+#heading {
+  color: wheat;
+  background-color: brown;
+  font-size: 50px;
+}
+
+.sub-heading {
+  color: red;
+}
+
+.nav-link {
+  color: green;
+  text-decoration: none;
+}
+
+#profile-card {
+  width: 200px;
+  padding: 20px;
+  margin: 20px auto;
+  border: 1px solid grey;
+  border-radius: 8px;
+}
+
+#profile-img {
+  /* width; 250px; */
+  width: 200px;
+  height: 250px;
+  border-radius: 50%;
+  /* border-radius: 50%; */
+}
+
+.profile-label {
+  font-size: 20px;
+  font-weight: 700;
+}
